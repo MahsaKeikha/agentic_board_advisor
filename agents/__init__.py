@@ -6,3 +6,14 @@ from .governance_agent import GovernanceAgent
 from .decisions_agent import DecisionsAgent
 from .narrative_agent import NarrativeAgent
 from .gatekeeper_agent import GatekeeperAgent
+
+__all__ = [
+    "IntakeAgent",
+    "AgendaAgent",
+    "KPIAgent",
+    "RiskAgent",
+    "GovernanceAgent",
+    "DecisionsAgent",
+    "NarrativeAgent",
+    "GatekeeperAgent",
+]
